@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "192802981510",
+    "firebase_url": "https://health-care-7302f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "health-care-7302f",
+    "storage_bucket": "health-care-7302f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192802981510:android:86e43cadf0696b8f497307",
+        "android_client_info": {
+          "package_name": "com.example.healthcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARKcc7tDQ2zXPk0GVtsvDZGG4cr7h39rA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192802981510:android:e538d16f678698cf497307",
+        "android_client_info": {
+          "package_name": "com.example.healthcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARKcc7tDQ2zXPk0GVtsvDZGG4cr7h39rA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

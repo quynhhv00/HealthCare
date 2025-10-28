@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvDevice"
+        android:text="Thiết bị: device_1"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvHeartRate"
+        android:text="Nhịp tim: -- bpm"
+        android:textSize="20sp"
+        android:textColor="#E53935"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvSpO2"
+        android:text="SpO₂: -- %"
+        android:textSize="20sp"
+        android:textColor="#1E88E5"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvSteps"
+        android:text="Bước chân: --"
+        android:textSize="20sp"
+        android:textColor="#43A047"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvTime"
+        android:text="Cập nhật lúc: --"
+        android:textSize="16sp"
+        android:textColor="#757575"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvAlert"
+        android:text="⚠️ Cảnh báo: Không có"
+        android:textSize="18sp"
+        android:textColor="#F57C00"
+        android:textStyle="bold"/>
+
+</LinearLayout>
